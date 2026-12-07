@@ -13,7 +13,7 @@ function loadLayout() {
           <span class="logo-text">Tiffany <em>Ong</em></span>
         </a>
         <nav aria-label="Main navigation">
-         <a href="/work.html">Work</a>
+         <a href="../index.html#selectedwork">Work</a>
           <a href="../index.html#about">About</a>
         </nav>
       </header>
