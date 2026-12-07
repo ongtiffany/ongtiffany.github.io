@@ -15,7 +15,6 @@ function loadLayout() {
         <nav aria-label="Main navigation">
          <a href="/work.html">Work</a>
           <a href="../index.html#about">About</a>
-          <a href="../index.html#contributions">Contributions</a>
         </nav>
       </header>
 
